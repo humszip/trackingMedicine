@@ -1,0 +1,14 @@
+[Unit]
+Description=Smart Pillbox Cloudflare Quick Tunnel
+After=network-online.target smart-pillbox-api.service
+Wants=network-online.target smart-pillbox-api.service
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/cloudflared tunnel --no-autoupdate --url http://127.0.0.1:8000
+Restart=always
+RestartSec=5
+User=pi
+
+[Install]
+WantedBy=multi-user.target

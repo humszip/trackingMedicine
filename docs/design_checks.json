@@ -1,0 +1,22 @@
+{
+  "target_pulses": [
+    0,
+    457,
+    914,
+    1371,
+    1829,
+    2286,
+    2743
+  ],
+  "max_quantization_error_deg": 0.048214285714266225,
+  "area_cm2": 31.292558542821844,
+  "volume_ml": 37.551070251386214,
+  "vertical_fov_mm": 224.3308076908828,
+  "bom_min_krw": 341000,
+  "bom_max_krw": 702000,
+  "budget_with_20pct": [
+    409200,
+    842400
+  ],
+  "assertions": "PASS; physical behavior untested"
+}

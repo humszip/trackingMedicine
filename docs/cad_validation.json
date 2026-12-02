@@ -1,0 +1,92 @@
+[
+  {
+    "part": "bearing_carrier",
+    "exit_code": 0,
+    "stderr": "",
+    "bytes": 516578
+  },
+  {
+    "part": "bearing_retainer",
+    "exit_code": 0,
+    "stderr": "",
+    "bytes": 321805
+  },
+  {
+    "part": "camera_mount",
+    "exit_code": 0,
+    "stderr": "",
+    "bytes": 320959
+  },
+  {
+    "part": "case",
+    "exit_code": 0,
+    "stderr": "",
+    "bytes": 919369
+  },
+  {
+    "part": "fit_coupon",
+    "exit_code": 0,
+    "stderr": "",
+    "bytes": 363548
+  },
+  {
+    "part": "index_disk",
+    "exit_code": 0,
+    "stderr": "",
+    "bytes": 813024
+  },
+  {
+    "part": "lid",
+    "exit_code": 0,
+    "stderr": "",
+    "bytes": 770779
+  },
+  {
+    "part": "lock_bracket",
+    "exit_code": 0,
+    "stderr": "",
+    "bytes": 128901
+  },
+  {
+    "part": "motor_mount",
+    "exit_code": 0,
+    "stderr": "",
+    "bytes": 593101
+  },
+  {
+    "part": "rail",
+    "exit_code": 0,
+    "stderr": "",
+    "bytes": 273079
+  },
+  {
+    "part": "sensor_bracket",
+    "exit_code": 0,
+    "stderr": "",
+    "bytes": 252719
+  },
+  {
+    "part": "shaft_hub",
+    "exit_code": 0,
+    "stderr": "",
+    "bytes": 605882
+  },
+  {
+    "part": "shutter",
+    "exit_code": 0,
+    "stderr": "",
+    "bytes": 68673
+  },
+  {
+    "part": "tray",
+    "exit_code": 0,
+    "stderr": "",
+    "bytes": 662488
+  },
+  {
+    "part": "weighing_plate",
+    "exit_code": 0,
+    "stderr": "",
+    "bytes": 909716
+  }
+]

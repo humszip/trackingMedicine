@@ -1,0 +1,11 @@
+.tools/
+firmware/.pio/
+firmware/test/*.exe
+__pycache__/
+*.onnx
+*.zip
+.env
+.env.*
+app/backend/data/
+app/backend/web/
+docs/*.jpg

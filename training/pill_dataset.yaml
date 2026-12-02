@@ -1,0 +1,12 @@
+path: ./dataset
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: pill_a
+  1: pill_b
+  2: pill_c
+  3: pill_d
+  4: pill_e
+

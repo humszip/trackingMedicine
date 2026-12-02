@@ -1,0 +1,302 @@
+[
+  {
+    "part": "bearing_carrier",
+    "triangles": 3104,
+    "non_two_face_edges": 0,
+    "components": 1,
+    "bounds_mm": [
+      [
+        -35.0,
+        35.0
+      ],
+      [
+        -35.0,
+        35.0
+      ],
+      [
+        0.0,
+        19.0
+      ]
+    ]
+  },
+  {
+    "part": "bearing_retainer",
+    "triangles": 1952,
+    "non_two_face_edges": 0,
+    "components": 1,
+    "bounds_mm": [
+      [
+        -35.0,
+        35.0
+      ],
+      [
+        -35.0,
+        35.0
+      ],
+      [
+        0.0,
+        2.0
+      ]
+    ]
+  },
+  {
+    "part": "camera_mount",
+    "triangles": 1976,
+    "non_two_face_edges": 0,
+    "components": 1,
+    "bounds_mm": [
+      [
+        0.0,
+        60.0
+      ],
+      [
+        0.0,
+        50.0
+      ],
+      [
+        0.0,
+        18.0
+      ]
+    ]
+  },
+  {
+    "part": "case",
+    "triangles": 5356,
+    "non_two_face_edges": 0,
+    "components": 1,
+    "bounds_mm": [
+      [
+        -105.0,
+        105.0
+      ],
+      [
+        -105.0,
+        105.0
+      ],
+      [
+        0.0,
+        153.0
+      ]
+    ]
+  },
+  {
+    "part": "fit_coupon",
+    "triangles": 2232,
+    "non_two_face_edges": 1,
+    "components": 1,
+    "bounds_mm": [
+      [
+        0.0,
+        90.0
+      ],
+      [
+        0.0,
+        40.0
+      ],
+      [
+        0.0,
+        9.0
+      ]
+    ]
+  },
+  {
+    "part": "index_disk",
+    "triangles": 4832,
+    "non_two_face_edges": 0,
+    "components": 1,
+    "bounds_mm": [
+      [
+        -86.0,
+        86.0
+      ],
+      [
+        -86.0,
+        86.0
+      ],
+      [
+        -9.0,
+        3.0
+      ]
+    ]
+  },
+  {
+    "part": "lid",
+    "triangles": 4592,
+    "non_two_face_edges": 0,
+    "components": 1,
+    "bounds_mm": [
+      [
+        -105.0,
+        105.0
+      ],
+      [
+        -105.0,
+        105.0
+      ],
+      [
+        0.0,
+        4.0
+      ]
+    ]
+  },
+  {
+    "part": "lock_bracket",
+    "triangles": 804,
+    "non_two_face_edges": 0,
+    "components": 1,
+    "bounds_mm": [
+      [
+        0.0,
+        70.0
+      ],
+      [
+        0.0,
+        54.0
+      ],
+      [
+        0.0,
+        5.0
+      ]
+    ]
+  },
+  {
+    "part": "motor_mount",
+    "triangles": 3560,
+    "non_two_face_edges": 0,
+    "components": 1,
+    "bounds_mm": [
+      [
+        -38.0,
+        38.0
+      ],
+      [
+        -23.0,
+        23.0
+      ],
+      [
+        0.0,
+        42.0
+      ]
+    ]
+  },
+  {
+    "part": "rail",
+    "triangles": 1644,
+    "non_two_face_edges": 0,
+    "components": 1,
+    "bounds_mm": [
+      [
+        0.0,
+        8.0
+      ],
+      [
+        0.0,
+        192.0
+      ],
+      [
+        0.0,
+        7.8
+      ]
+    ]
+  },
+  {
+    "part": "sensor_bracket",
+    "triangles": 1572,
+    "non_two_face_edges": 0,
+    "components": 1,
+    "bounds_mm": [
+      [
+        0.0,
+        35.0
+      ],
+      [
+        0.0,
+        20.0
+      ],
+      [
+        0.0,
+        30.0
+      ]
+    ]
+  },
+  {
+    "part": "shaft_hub",
+    "triangles": 3368,
+    "non_two_face_edges": 0,
+    "components": 1,
+    "bounds_mm": [
+      [
+        -19.0,
+        19.0
+      ],
+      [
+        -19.0,
+        19.0
+      ],
+      [
+        0.0,
+        5.0
+      ]
+    ]
+  },
+  {
+    "part": "shutter",
+    "triangles": 436,
+    "non_two_face_edges": 0,
+    "components": 1,
+    "bounds_mm": [
+      [
+        -8.0,
+        76.0
+      ],
+      [
+        0.0,
+        84.0
+      ],
+      [
+        0.0,
+        20.0
+      ]
+    ]
+  },
+  {
+    "part": "tray",
+    "triangles": 3920,
+    "non_two_face_edges": 0,
+    "components": 1,
+    "bounds_mm": [
+      [
+        -90.0,
+        90.0
+      ],
+      [
+        -90.0,
+        90.0
+      ],
+      [
+        0.0,
+        15.0
+      ]
+    ]
+  },
+  {
+    "part": "weighing_plate",
+    "triangles": 5424,
+    "non_two_face_edges": 0,
+    "components": 1,
+    "bounds_mm": [
+      [
+        -95.0,
+        95.0
+      ],
+      [
+        -95.0,
+        95.0
+      ],
+      [
+        0.0,
+        6.0
+      ]
+    ]
+  }
+]

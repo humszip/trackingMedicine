@@ -1,0 +1,55 @@
+from pathlib import Path
+import math
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+from matplotlib.patches import Circle,Rectangle,Wedge,FancyArrowPatch
+root=Path(__file__).resolve().parents[1];out=root/'docs/figures';out.mkdir(exist_ok=True)
+plt.rcParams['font.family']='Malgun Gothic'
+plt.rcParams['axes.unicode_minus']=False
+def rect(ax,x,y,w,h,label='',color='#dbeafe'):
+    ax.add_patch(Rectangle((x,y),w,h,facecolor=color,edgecolor='#334155',lw=1.2))
+    if label:ax.text(x+w/2,y+h/2,label,ha='center',va='center',fontsize=9)
+def arrow(ax,a,b,label=''):
+    ax.add_patch(FancyArrowPatch(a,b,arrowstyle='->',mutation_scale=12,color='#334155'))
+    if label:ax.text((a[0]+b[0])/2,(a[1]+b[1])/2,label,fontsize=8,backgroundcolor='white')
+fig,axs=plt.subplots(1,3,figsize=(18,7),layout='constrained')
+ax=axs[0];ax.set_title('상단 | 덮개 제거 / 인출 창 투영',fontweight='bold')
+for r,c in [(105,'#e2e8f0'),(90,'#ccfbf1'),(20,'#94a3b8')]:ax.add_patch(Circle((0,0),r,facecolor=c,edgecolor='#334155'))
+for k in range(7):
+    a=math.radians((k+.5)*360/7);ax.plot([20*math.cos(a),90*math.cos(a)],[20*math.sin(a),90*math.sin(a)],color='#334155')
+    a=math.radians(k*360/7);ax.text(57*math.cos(a),57*math.sin(a),'월화수목금토일'[k],ha='center',va='center',fontsize=14)
+ax.add_patch(Wedge((0,0),86,-19,19,width=56,facecolor='#fbbf24',alpha=.45))
+ax.annotate('38° 인출 창\n다른 칸은 덮개로 차단',xy=(82,15),xytext=(15,118),arrowprops={'arrowstyle':'->'},fontsize=9)
+ax.text(0,-120,'트레이 Ø180 / 케이스 Ø210\n7칸 × 51.428571°',ha='center')
+ax.set(xlim=(-125,125),ylim=(-140,145),aspect='equal');ax.axis('off')
+ax=axs[1];ax.set_title('단면 | 계량 하중 경로',fontweight='bold')
+rect(ax,-105,0,210,4,'고정 베이스','#cbd5e1');rect(ax,-105,4,3,149);rect(ax,102,4,3,149)
+rect(ax,-80,4,40,6);rect(ax,-70,10,80,12.7,'로드셀','#fde68a');rect(ax,-15,22.7,30,7.3)
+rect(ax,-95,30,190,6,'계량대','#fed7aa');rect(ax,-21,36,42,38,'모터','#94a3b8')
+rect(ax,-9.5,80,19,25,'','#94a3b8');rect(ax,-4,94,8,43)
+for x in [-29,29]:rect(ax,x-2,36,4,72,'','#94a3b8')
+rect(ax,-35,108,70,19,'베어링 타워');rect(ax,-19,132,38,5)
+rect(ax,-90,137,180,3,'','#5eead4');rect(ax,-90,140,2.4,12);rect(ax,87.6,140,2.4,12)
+rect(ax,-105,153,210,4,'고정 덮개','#94a3b8')
+arrow(ax,(70,135),(70,38),'트레이→축→베어링');arrow(ax,(55,28),(5,24),'계량대→셀');arrow(ax,(-62,9),(-62,4))
+ax.text(0,177,'상부 간격 1mm / 케이스와 비접촉\n모터·핀·센서 모두 계량대 위',ha='center',fontsize=10)
+ax.set(xlim=(-115,115),ylim=(-8,200),aspect='equal');ax.axis('off')
+ax=axs[2];ax.set_title('측면 | 독립 카메라 거치대',fontweight='bold')
+rect(ax,-120,0,270,6,'고정 바닥판');rect(ax,-105,6,210,153,'본체\n계량부는 내부에 분리');rect(ax,130,6,20,450,'','#cbd5e1');rect(ax,-10,435,160,20,'','#cbd5e1');rect(ax,-15,430,30,12,'카메라','#94a3b8')
+ax.plot([0,-112],[430,140],'--',color='#14b8a6');ax.plot([0,112],[430,140],'--',color='#14b8a6')
+ax.annotate('',xy=(-115,440),xytext=(-115,140),arrowprops={'arrowstyle':'<->'})
+ax.text(-110,300,'약 평면 위\n약300mm',fontsize=9)
+ax.annotate('덮개 제거 → 옆으로 인출\n카메라 위치 유지',xy=(-60,162),xytext=(-115,215),arrowprops={'arrowstyle':'->'},fontsize=9)
+ax.set(xlim=(-145,170),ylim=(-10,480),aspect='equal');ax.axis('off')
+fig.suptitle('회전식 스마트 약통 v0.1 — 개념 단면 및 기준 치수 (실측 조립 전)',fontsize=18,fontweight='bold')
+fig.savefig(out/'mechanical_views.png',dpi=150);fig.savefig(out/'mechanical_views.svg');plt.close(fig)
+fig,ax=plt.subplots(figsize=(14,8));ax.set(xlim=(0,14),ylim=(0,8));ax.axis('off')
+rect(ax,.3,5.6,2.2,1.2,'12V 4A\n퓨즈·비상정지');rect(ax,4,5.6,2,1.2,'DRV8825\nSTEP / DIR');rect(ax,7.5,5.6,2,1.2,'스테퍼 1개')
+rect(ax,4,3,2,1.4,'ESP32\nRTC + 로컬 일정');rect(ax,.3,3,2.2,1.4,'하드웨어 인터록\n닫힘·핀·비상');rect(ax,7.5,.5,2.5,1,'MOSFET ×2\n셔터핀 / 회전핀')
+rect(ax,4,.5,2,1,'HX711\n전체 계량 셀');rect(ax,.3,.5,2.2,1,'12V→5V buck');rect(ax,10.8,3,2.8,1.4,'Raspberry Pi\nDB / 웹 / 텔레그램');rect(ax,10.8,5.6,2.8,1.2,'카메라 1개\nCSI');rect(ax,10.8,.5,2.8,1,'별도 5.1V 3A')
+for a,b,l in [((2.5,6.2),(4,6.2),'VMOT'),((6,6.2),(7.5,6.2),'코일'),((5,4.4),(5,5.6),'STEP/DIR'),((2.5,4),(4,4),'입력'),((1.4,4.4),(4,5.7),'nEN 게이트'),((6,3.1),(8.7,1.5),'GPIO'),((5,1.5),(5,3),'ADC'),((2.5,1),(4,3),'5V'),((10.8,3.7),(6,3.7),'Wi-Fi'),((12.2,5.6),(12.2,4.4),'CSI'),((12.2,1.5),(12.2,3),'USB-C')]:arrow(ax,a,b,l)
+ax.text(7,7.5,'전자 연결 개요 — 상세 핀맵은 electronics.md',ha='center',fontsize=18,fontweight='bold')
+ax.text(7,2,'모터 허가: 덮개닫힘 ∧ 셔터닫힘 ∧ 셔터잠김 ∧ 회전핀후퇴 ∧ 비상정상',ha='center',fontsize=11)
+fig.savefig(out/'wiring.png',dpi=150,bbox_inches='tight');fig.savefig(out/'wiring.svg',bbox_inches='tight');plt.close(fig)
+print('Generated mechanical_views and wiring PNG/SVG')
